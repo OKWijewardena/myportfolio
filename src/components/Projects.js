@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import proj1 from '../assets/img/1.png';
-import proj2 from '../assets/img/2.png';
-import proj3 from '../assets/img/3.png';
-import proj4 from '../assets/img/4.png';
-import proj5 from '../assets/img/5.png';
-import proj6 from '../assets/img/6.jpg';
+import proj1 from '../assets/img/smartco.jpg';
+import proj2 from '../assets/img/localshop.jpg';
+import proj3 from '../assets/img/thinkable.jpg';
+import proj4 from '../assets/img/ministore.jpg';
+import proj5 from '../assets/img/smartco-mobile.jpg';
+import proj6 from '../assets/img/social-media-ai.jpg';
 import proj7 from '../assets/img/7.jpg';
 import proj8 from '../assets/img/8.jpg';
 import proj9 from '../assets/img/9.jpg';
@@ -13,6 +13,10 @@ import proj10 from '../assets/img/10.jpg';
 import proj11 from '../assets/img/11.jpg';
 import proj12 from '../assets/img/12.jpg';
 import proj13 from '../assets/img/13.jpeg';
+import arviHealth from '../assets/img/arvi-health.jpg';
+import aiCodeGenerator from '../assets/img/ai-code-generator.jpg';
+import aiTableCreator from '../assets/img/ai-table-creator.jpg';
+import pdfQa from '../assets/img/pdf-qa.jpg';
 
 const ease = [0.22, 1, 0.36, 1];
 const vp = { once: false, amount: 0.2 };
@@ -66,14 +70,15 @@ export const Projects = () => {
 
   const projectData = {
     industrial: [
+      { title: 'Arvi Health', description: 'Medical SaaS platform for clinicians. Manages patient records and appointments with search by name, date of birth, appointment date and Medicare number, CSV patient import, letters, meeting minutes, tasks, templates and an AI assistant.', imgUrl: arviHealth, projectLink: '' },
       { title: 'Thinkable', description: 'Event management platform with dual user roles — hosts and attendees. Hosts request admin approval, then list events with details and ticketing. Built with Strapi + Node.js backend and Next.js frontend.', imgUrl: proj3, projectLink: 'https://github.com/OKWijewardena/Thinkable_Frontend.git' },
       { title: 'SmartCo', description: 'SaaS platform for a Qatar-based company. Supports admin, employee, super admin, and customer roles. Built with Node.js + Express backend and React.js with Material UI.', imgUrl: proj1, projectLink: 'https://github.com/OKWijewardena/SmarCo.git' },
       { title: 'LocalShop', description: 'SaaS web app that lets customers create and manage their own online stores. Implemented with PHP Laravel.', imgUrl: proj2, projectLink: 'https://app.localshop.lk/login' },
       { title: 'SmartCo Mobile', description: 'Flutter mobile app for SmartCo Qatar customers, consuming Express.js APIs for data handling.', imgUrl: proj5, projectLink: 'https://github.com/OKWijewardena/SmartCo_monile_app.git' },
       { title: 'Ministore', description: 'SaaS platform enabling customers to build and run their own online stores, built with PHP Laravel.', imgUrl: proj4, projectLink: 'https://app.ministore.lk/login' },
-      { title: 'AI Code Generator', description: 'Python + OpenAI powered app that generates style-matched code snippets based on user requirements.', imgUrl: proj6, projectLink: 'https://github.com/OKWijewardena/Table-converter-App.git' },
-      { title: 'AI Table Creator', description: 'Python + OpenAI app that auto-generates structured tables from natural language descriptions.', imgUrl: proj6, projectLink: 'https://github.com/OKWijewardena/Table-converter-App.git' },
-      { title: 'PDF Q&A App', description: 'AI-powered tool that reads PDF files and answers multiple questions using OpenAI and Python.', imgUrl: proj6, projectLink: 'https://github.com/OKWijewardena/PDF-Questions-App.git' },
+      { title: 'AI Code Generator', description: 'Python + OpenAI powered app that generates style-matched code snippets based on user requirements.', imgUrl: aiCodeGenerator, projectLink: 'https://github.com/OKWijewardena/Table-converter-App.git' },
+      { title: 'AI Table Creator', description: 'Python + OpenAI app that auto-generates structured tables from natural language descriptions.', imgUrl: aiTableCreator, projectLink: 'https://github.com/OKWijewardena/Table-converter-App.git' },
+      { title: 'PDF Q&A App', description: 'AI-powered tool that reads PDF files and answers multiple questions using OpenAI and Python.', imgUrl: pdfQa, projectLink: 'https://github.com/OKWijewardena/PDF-Questions-App.git' },
       { title: 'Social Media AI', description: 'Python + OpenAI app that generates complete social media marketing strategies from a brief.', imgUrl: proj6, projectLink: 'https://github.com/OKWijewardena/Social-media-marketing-app.git' },
     ],
     university: [
@@ -152,6 +157,7 @@ export const Projects = () => {
               <motion.div className="project-body" variants={bodyV}>
                 <h4>{project.title}</h4>
                 <p>{project.description}</p>
+                {project.projectLink && (
                 <a
                   href={project.projectLink}
                   target="_blank"
@@ -165,6 +171,7 @@ export const Projects = () => {
                     <line x1="10" y1="14" x2="21" y2="3" />
                   </svg>
                 </a>
+                )}
               </motion.div>
             </div>
             </motion.div>
