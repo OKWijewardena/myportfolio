@@ -84,7 +84,7 @@ export const Banner = () => {
                 <span className="stat-label">Years Experience</span>
               </div>
               <div className="stat-item">
-                <span className="stat-number">15+</span>
+                <span className="stat-number">20+</span>
                 <span className="stat-label">Projects Built</span>
               </div>
               <div className="stat-item">

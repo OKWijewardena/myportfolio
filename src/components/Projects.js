@@ -66,11 +66,13 @@ export const Projects = () => {
     { id: 'industrial', label: 'Industry' },
     { id: 'university', label: 'University' },
     { id: 'research', label: 'Research' },
+    { id: 'personal', label: 'Personal' },
   ];
 
   const projectData = {
     industrial: [
-      { title: 'Arvi Health', description: 'Medical SaaS platform for clinicians. Manages patient records and appointments with search by name, date of birth, appointment date and Medicare number, CSV patient import, letters, meeting minutes, tasks, templates and an AI assistant.', imgUrl: arviHealth, projectLink: '' },
+      { title: 'Arvi Health Mobile App', description: 'Mobile app for clinicians to manage patients on the go. Browse and search the full patient list, add new patients, create and review letters, record voice notes, and keep files in storage — all in one place.', imgUrl: `${process.env.PUBLIC_URL}/project_imgs/arvi-health.jpg`, projectLink: 'https://play.google.com/store/apps/details?id=com.healthai.mobile&hl=en&pli=1' },
+      { title: 'Arvi Health', description: 'Medical SaaS platform for clinicians. Manages patient records and appointments with search by name, date of birth, appointment date and Medicare number, CSV patient import, letters, meeting minutes, tasks, templates and an AI assistant.', imgUrl: arviHealth, projectLink: 'https://platform.arvihealth.com/login' },
       { title: 'Thinkable', description: 'Event management platform with dual user roles — hosts and attendees. Hosts request admin approval, then list events with details and ticketing. Built with Strapi + Node.js backend and Next.js frontend.', imgUrl: proj3, projectLink: 'https://github.com/OKWijewardena/Thinkable_Frontend.git' },
       { title: 'SmartCo', description: 'SaaS platform for a Qatar-based company. Supports admin, employee, super admin, and customer roles. Built with Node.js + Express backend and React.js with Material UI.', imgUrl: proj1, projectLink: 'https://github.com/OKWijewardena/SmarCo.git' },
       { title: 'LocalShop', description: 'SaaS web app that lets customers create and manage their own online stores. Implemented with PHP Laravel.', imgUrl: proj2, projectLink: 'https://app.localshop.lk/login' },
@@ -88,6 +90,10 @@ export const Projects = () => {
       { title: 'Hotel Event Planner', description: 'Hotel event planning system built with Java and Apache Tomcat.', imgUrl: proj10, projectLink: 'https://github.com/OKWijewardena/Hotel-Management.git' },
       { title: 'AutoCare Mobile App', description: 'Supplier item management for a vehicle service and spare parts system, built with Java and SQLite.', imgUrl: proj11, projectLink: 'https://github.com/OKWijewardena/AutoCare-MAD-Project-.git' },
       { title: 'SoundSpace Store', description: 'Musical instruments e-commerce store built with HTML, CSS, JavaScript, and PHP.', imgUrl: proj12, projectLink: 'https://github.com/OKWijewardena/SoundSpace.git' },
+    ],
+    personal: [
+      { title: 'TicketsMoon', description: 'Online event ticketing platform for Sri Lanka covering concerts, stage dramas, dinner dances and festivals. Users browse events by category and city, pick an exact seat or table on an interactive map, pay securely in rupees through Genie Business, and receive QR e-tickets by email instantly.', imgUrl: `${process.env.PUBLIC_URL}/project_imgs/ticketsmoon.jpg`, projectLink: 'https://ticketsmoon.com/' },
+      { title: 'BusMate', description: 'Intercity bus ticket booking platform for Sri Lanka, in Sinhala, Tamil and English. Passengers search routes by date, pick window or aisle seats on a real seat map, pay by card through GeniePay, and get a QR ticket by SMS or email. Bus operators can register their buses and get passenger lists, QR check-in and booking reports.', imgUrl: `${process.env.PUBLIC_URL}/project_imgs/busmate.jpg`, projectLink: 'https://busmate.lk/' },
     ],
     research: [
       { title: 'ML Movie Casting App', description: 'Machine learning web application using Python Flask as the backend and React.js as the frontend for intelligent movie casting recommendations.', imgUrl: proj13, projectLink: 'https://github.com/OKWijewardena/Movie-Casting-App.git' },
@@ -158,19 +164,19 @@ export const Projects = () => {
                 <h4>{project.title}</h4>
                 <p>{project.description}</p>
                 {project.projectLink && (
-                <a
-                  href={project.projectLink}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="project-link-btn link-arrow"
-                >
-                  View Project
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
-                    <polyline points="15 3 21 3 21 9" />
-                    <line x1="10" y1="14" x2="21" y2="3" />
-                  </svg>
-                </a>
+                  <a
+                    href={project.projectLink}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="project-link-btn link-arrow"
+                  >
+                    View Project
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                  </a>
                 )}
               </motion.div>
             </div>
