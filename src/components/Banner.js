@@ -53,7 +53,6 @@ export const Banner = () => {
       <div className="container-custom" style={{ width: '100%' }}>
         <div className="banner-two-col">
           <motion.div className="banner-content" variants={heroContainer} initial="hidden" animate="show">
-            <motion.div className="tagline-pill" variants={heroItem}>Available for freelance work</motion.div>
 
             <motion.h2 className="banner-title" variants={heroItem}>
               <div className="name">Hi, I'm Oshan</div>

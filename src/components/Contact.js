@@ -80,9 +80,9 @@ export const Contact = () => {
   };
 
   const socials = [
-    { href: 'https://www.linkedin.com/in/oshan-wijewardena-853995217/', icon: navIcon1, label: 'LinkedIn — Connect professionally' },
-    { href: 'https://github.com/OKWijewardena', icon: navIcon2, label: 'GitHub — See my code' },
-    { href: 'https://www.instagram.com/oshanwijewardhane', icon: navIcon3, label: 'Instagram — Follow me' },
+    { href: 'https://www.linkedin.com/in/oshan-wijewardena-853995217/', icon: navIcon1, label: 'LinkedIn: Connect professionally' },
+    { href: 'https://github.com/OKWijewardena', icon: navIcon2, label: 'GitHub: See my code' },
+    { href: 'https://www.instagram.com/oshanwijewardhane', icon: navIcon3, label: 'Instagram: Follow me' },
   ];
 
   return (

@@ -391,11 +391,6 @@ body {
   margin-bottom: 12px;
 }
 
-.section-eyebrow::before {
-  content: '';
-  width: 24px; height: 1px;
-  background: var(--accent);
-}
 
 .section-title {
   font-family: 'Inter', sans-serif;
